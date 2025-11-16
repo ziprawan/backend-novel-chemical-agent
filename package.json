@@ -6,7 +6,12 @@
     "dev": "bun run --watch src/index.ts"
   },
   "dependencies": {
-    "elysia": "latest"
+    "@elysiajs/cors": "^1.4.0",
+    "@elysiajs/jwt": "^1.4.0",
+    "@elysiajs/openapi": "^1.4.11",
+    "elysia": "latest",
+    "kysely": "^0.28.8",
+    "kysely-bun-sqlite": "^0.4.0"
   },
   "devDependencies": {
     "bun-types": "latest"
